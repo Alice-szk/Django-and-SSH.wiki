@@ -110,7 +110,7 @@ Hibernate can map the JOPO entities represented by the object model into the rel
 
 ### The core composition of Hibernate
 
-![](http://img.blog.csdn.net/20140827164317639?watermark/2/text/aHR0cDovL2Jsb2cuY3Nkbi5uZXQvaml1cWl5dWxpYW5n/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/SouthEast)
+![](https://tse1-mm.cn.bing.net/th/id/OIP.ZiO8R1HPOsW03XOlPMe_uwAAAA?pid=Api&rs=1)
 
 |   Contain  |            introduce                |
 |:---------:|:--------------------------------------------|

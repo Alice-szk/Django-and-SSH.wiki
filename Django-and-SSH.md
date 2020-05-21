@@ -46,6 +46,17 @@ Moreover, due to the small coupling degree between different layers, it is benef
 
 ## Struts
 
+### What is the Struts
+
+In terms of simplicity, Struts is the simplest of the three frameworks, which is based on MVC.
+It adopts JavaServlet/JSP technology to realize the application framework of MVC design pattern based on Java EEWeb application, which is a concrete realization of MVC or a concrete product of MVC.
+
+### The core composition of Struts
+
+The core of Struts is also the core of MVC. Struts is a concrete product of MVC.
+
+![](http://img.blog.csdn.net/20140827164310993?watermark/2/text/aHR0cDovL2Jsb2cuY3Nkbi5uZXQvaml1cWl5dWxpYW5n/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/SouthEast)
+
 
 
 ## Spring

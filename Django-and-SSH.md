@@ -9,7 +9,7 @@
 
 <a id="1" />
 
-## SSH framework
+# SSH framework
 
 
 Official statement: SSH is an integrated framework of struts+spring+hibernate and a popular open source framework for web applications. 
@@ -29,7 +29,7 @@ In terms of function, the system of SSH framework can be divided into four layer
 
 <a id="2" />
 
-## The business process of SSH framework
+# The business process of SSH framework
 
 The basic business process of building the system by SSH is as follows:
 1. In the presentation layer, the interactive interface is firstly realized through the JSP page, which is responsible for sending the Request and receiving the Response. Then, Struts delegates the Request received by the ActionServlet to the corresponding Action according to the configuration file (struts-config.xml).
@@ -42,10 +42,19 @@ Using the above development model, not only the view, controller and model are c
 In this way, no matter how the front end changes, the model layer only needs a few changes, and the changes of the database will not affect the front end, greatly improving the reusability of the system.
 Moreover, due to the small coupling degree between different layers, it is beneficial for team members to work in parallel, which greatly improves the development efficiency.
 
+# SSH = Struts + Spring + Hibernate
+
+## Struts
+
+
+
+## Spring
+
+## Hibernate
 
 <a id="3" />
 
-## The advantages of SSH framework
+# The advantages of SSH framework
 
 1. A typical three-tier architecture embodies the idea of MVC(Model, View and Controller), which can relieve developers of the burden and effort of re-establishing solutions to complex problems, facilitate agile development of new requirements, and reduce the development time cost
 
@@ -57,7 +66,7 @@ Moreover, due to the small coupling degree between different layers, it is benef
 
 <a id="4" />
 
-## The significance of SSH framework
+# The significance of SSH framework
 
 The use of the framework can greatly shorten the development cycle of large-scale systems and improve the development quality. For traditional Java programming, comparing the object-oriented technology based on the class library, the framework has sealed these codes for us. In the development process, as long as we can call these already written classes or interfaces to implement the methods, or rewrite the methods to make them Our work services can save our development cycle. Make the work more efficient and orderly.
 
@@ -65,7 +74,7 @@ Application framework is more inclined to software reuse for professional fields
 
 <a id="5" />
 
-## The differences between SSH framework and Django framework
+# The differences between SSH framework and Django framework
 
   The SSH framework uses the MVC design pattern, and the Django framework uses the MVT design pattern.But MVT is yet another design pattern similar to MVC. It is also used for implementing web interfaces and applications but in contrast to MVC, the controller part is taken care for us by the framework itself.
 

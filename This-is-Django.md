@@ -1,6 +1,7 @@
 # Django
 
 ##MVC
+
 Django's MVC based design is beautiful:
 1.ORM (object relational mapping): define your data model in the form of Python class. ORM connects the model and relational database, and you will get a very easy to use database API. At the same time, you can also use the original SQL sentences in Django.
 2.URL dispatch: using regular expressions to match URLs, you can design arbitrary URLs without framework specific restrictions. As flexible as you like.

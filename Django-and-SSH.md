@@ -45,7 +45,7 @@ Moreover, due to the small coupling degree between different layers, it is benef
 
 <a id="3" />
 
-## The advantages of the SSH framework
+## The advantages of SSH framework
 
 1. A typical three-tier architecture embodies the idea of MVC(Model, View and Controller), which can relieve developers of the burden and effort of re-establishing solutions to complex problems, facilitate agile development of new requirements, and reduce the development time cost
 
@@ -57,7 +57,7 @@ Moreover, due to the small coupling degree between different layers, it is benef
 
 <a id="4" />
 
-## The significance of the SSH framework
+## The significance of SSH framework
 
 The use of the framework can greatly shorten the development cycle of large-scale systems and improve the development quality. For traditional Java programming, comparing the object-oriented technology based on the class library, the framework has sealed these codes for us. In the development process, as long as we can call these already written classes or interfaces to implement the methods, or rewrite the methods to make them Our work services can save our development cycle. Make the work more efficient and orderly.
 
@@ -65,7 +65,7 @@ Application framework is more inclined to software reuse for professional fields
 
 <a id="5" />
 
-## The differences between the SSH framework and the Django framework
+## The differences between SSH framework and Django framework
 
   The SSH framework uses the MVC design pattern, and the Django framework uses the MVT design pattern.But MVT is yet another design pattern similar to MVC. It is also used for implementing web interfaces and applications but in contrast to MVC, the controller part is taken care for us by the framework itself.
 

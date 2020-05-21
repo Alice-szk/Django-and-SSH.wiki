@@ -3,6 +3,7 @@
 # Overview
 * <a href="#1"> What is SSH </a>
 * <a href="#2"> The business process of SSH framework </a>
+* <a href="#6"> SSH = Struts + Spring + Hibernate </a>
 * <a href="#3"> The advantages of the SSH framework </a>
 * <a href="#4"> The advantages of the SSH framework </a>
 * <a href="#5"> The differences between the SSH framework and the Django framework </a>
@@ -41,6 +42,8 @@ The basic business process of building the system by SSH is as follows:
 Using the above development model, not only the view, controller and model are completely separated, but also the business logic layer and the persistence layer are separated.
 In this way, no matter how the front end changes, the model layer only needs a few changes, and the changes of the database will not affect the front end, greatly improving the reusability of the system.
 Moreover, due to the small coupling degree between different layers, it is beneficial for team members to work in parallel, which greatly improves the development efficiency.
+
+<a id="6" />
 
 # SSH = Struts + Spring + Hibernate
 

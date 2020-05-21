@@ -1,4 +1,4 @@
-## # ### # SSH
+# SSH
 
 ## SSH framework. 
 Official statement: SSH is an integrated framework of struts+spring+hibernate and a popular open source framework for web applications. 
